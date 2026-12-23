@@ -4,18 +4,42 @@ A portfolio website project built from a person's professional profile and a vis
 
 ## Project context
 
-The portfolio subject will be provided later through:
+The portfolio subject will be provided through:
 
 - Their LinkedIn profile URL
 - One or more URLs showing the desired theme or design system
 
-Use those sources to shape the portfolio content and visual direction. Do not assume the implementation stack or create the full site structure before those references arrive.
+Use those sources to shape the portfolio content and visual direction. Do not assume the implementation stack or build the full site structure before those references arrive.
 
 ## Recommended project structure
 
-A folder/file structure was proposed as an initial recommendation, not a requirement to implement immediately. Keep it flexible: confirm it against the supplied profile, design references, and chosen stack before creating files.
+This structure is a recommendation from the project brief, not an instruction to create these files immediately. Confirm it against the supplied profile, design references, and chosen stack before implementation.
 
-> The structure diagram from the initial reference image still needs to be transcribed here. The image was not readable in this session, so no folder names are guessed.
+```text
+project/
+├── README.md
+├── AGENTS.md
+├── context/
+│   ├── project-brief.md
+│   ├── brand-guidelines.md
+│   ├── copywriting-style.md
+│   ├── sources.md
+│   ├── decisions.md
+│   └── handoff.md
+├── references/
+│   └── writing-samples.md
+├── assets/
+│   ├── images/
+│   └── asset-manifest.md
+├── outputs/
+│   └── demo-presentation.html
+└── .gitignore
+```
+
+- `context/`: project brief, reusable brand guidance, copywriting style, sources, decisions, and handoff notes.
+- `references/`: writing samples and other reference material.
+- `assets/`: images plus an asset manifest.
+- `outputs/`: generated deliverables; `demo-presentation.html` is example output from the reference, not a required portfolio filename.
 
 ## Status
 
